@@ -1,0 +1,54 @@
+[
+  {
+    "id": "midway-place-finder",
+    "title": "Midway Place Finder",
+    "summary": "Full-stack app that finds the fairest place to meet, using real-time traffic and transit data instead of simple geographic midpoints.",
+    "description": "Built a full-stack web application with React, Vite, and Node.js that computes optimal meeting locations from real-time traffic and transit data. Designed a time-aware routing algorithm that balances travel time across participants rather than defaulting to a geographic midpoint, ensuring every attendee gets a genuinely fair commute. Integrated the Google Maps and Places APIs for live routing and venue data, and used the Gemini API to power smart, category-based place recommendations. Automated ICS calendar generation for one-click scheduling and shipped on Vercel with serverless functions, following modern development practices with Git and ESLint.",
+    "techStack": ["React.js", "Vite", "Node.js", "Google Maps API", "Gemini API"],
+    "imageUrl": "/MidWay.png",
+    "liveUrl": "https://midwaymeet.vercel.app",
+    "repoUrl": "",
+    "impact": "Replaces guesswork midpoints with a fairness-optimized routing algorithm and automated scheduling",
+    "featured": true,
+    "order": 1
+  },
+  {
+    "id": "greencart",
+    "title": "GreenCart",
+    "summary": "Full-stack grocery delivery app with optimized Stripe payment flows, cutting checkout time by 20%.",
+    "description": "Architected end-to-end e-commerce flows covering auth, cart, and orders for seamless user transactions. Integrated Stripe and Cloudinary for secure payments and optimized product image delivery, reducing media load times by 30-40%. Designed REST APIs and MongoDB schemas to handle 100+ concurrent requests while ensuring data consistency, and deployed on Vercel with scalable backend services achieving 99.9% reliable performance.",
+    "techStack": ["React.js", "Node.js", "Express.js", "MongoDB", "Stripe", "Cloudinary", "Context API"],
+    "imageUrl": "/greencart.png",
+    "liveUrl": "https://greencart-seven-zeta.vercel.app",
+    "repoUrl": "https://github.com/kushgit9842/greencart",
+    "impact": "Reduced checkout time by 20% and media load times by 30-40%, handling 100+ concurrent requests at 99.9% uptime",
+    "featured": true,
+    "order": 2
+  },
+  {
+    "id": "leetcode-github-sync",
+    "title": "LeetCode → GitHub Sync",
+    "summary": "Chrome extension that automatically syncs LeetCode submissions to GitHub, saving 3+ hours a week.",
+    "description": "Automated submission detection using DOM MutationObserver, syncing 300+ problems to GitHub and eliminating 100% of manual upload effort. Integrated the LeetCode GraphQL API and GitHub REST API with SHA-based updates for reliable version control and metadata tracking, achieving a 99.9% successful synchronization rate. Structured solutions into topic-wise folders with a streak dashboard to reduce time spent locating past solutions.",
+    "techStack": ["JavaScript", "Chrome Extension APIs", "GraphQL", "GitHub REST API"],
+    "imageUrl": "/LeetCodeSync.png",
+    "liveUrl": "https://github.com/kushgit9842/Leetcode-Sync-Engine",
+    "repoUrl": "https://github.com/kushgit9842/Leetcode-Sync-Engine",
+    "impact": "Adopted by 100+ users, saving ~3 hours/week each with a 99.9% sync success rate",
+    "featured": true,
+    "order": 3
+  },
+  {
+    "id": "leetcode-thinking-coach",
+    "title": "LeetCode Thinking Coach",
+    "summary": "AI-powered Chrome extension delivering guided LeetCode hints and debugging support in real time.",
+    "description": "Developed a Manifest V3 Chrome extension using Side Panel APIs for real-time coding guidance directly inside LeetCode. Implemented structured AI hint flows — Direction, Approach, What Next, and Debug assistance — with secure background service-worker based API handling. Built real-time content extraction for problem statements, selected languages, and editor code context to ground the AI's suggestions.",
+    "techStack": ["JavaScript", "Chrome Extension APIs", "Manifest V3", "Groq API (Llama 3)", "Claude API", "HTML", "CSS"],
+    "imageUrl": "/leetcodehelpp.png",
+    "liveUrl": "https://github.com/kushgit9842/Leetcode-Thinking-Coach",
+    "repoUrl": "https://github.com/kushgit9842/Leetcode-Thinking-Coach",
+    "impact": "Delivers structured, real-time AI coaching without leaving the LeetCode editor",
+    "featured": true,
+    "order": 4
+  }
+]

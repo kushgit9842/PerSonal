@@ -1,0 +1,16 @@
+[
+  {
+    "id": "proddtech-2025",
+    "company": "Proddtech Consulting Private Limited",
+    "role": "Software Developer Intern (Remote)",
+    "startDate": "2025-05",
+    "endDate": "2025-07",
+    "location": "Bangalore, India",
+    "achievements": [
+      "Refactored a monolithic dashboard into 8+ reusable React modules, boosting maintainability and load times",
+      "Built interactive geospatial range sliders and map filters for real-time location queries",
+      "Used React Router history API to persist search state across navigation, preventing data loss"
+    ],
+    "technologies": ["React", "React Router", "JavaScript"]
+  }
+]

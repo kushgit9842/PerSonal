@@ -1,0 +1,57 @@
+// ============================================
+// TypeScript Interfaces for Portfolio Data
+// ============================================
+
+export interface PersonalInfo {
+  name: string;
+  title: string;
+  tagline: string;
+  email: string;
+  github: string;
+  linkedin: string;
+  twitter?: string;
+  resumeUrl?: string;
+  avatarUrl?: string;
+  location?: string;
+}
+
+export type SkillCategory =
+  | "Frontend"
+  | "Backend"
+  | "Database"
+  | "DevOps"
+  | "Tools"
+  | "Languages";
+
+export interface Project {
+  id: string;
+  title: string;
+  summary: string;
+  description: string;
+  techStack: string[];
+  imageUrl?: string;
+  liveUrl?: string;
+  repoUrl?: string;
+  impact?: string;
+  featured: boolean;
+  order: number;
+}
+
+export interface Experience {
+  id: string;
+  company: string;
+  companyUrl?: string;
+  role: string;
+  startDate: string;
+  endDate?: string;
+  location?: string;
+  achievements: string[];
+  technologies?: string[];
+}
+
+export interface Skill {
+  name: string;
+  category: SkillCategory;
+  proficiency?: number; // 1–5
+  iconUrl?: string;
+}
