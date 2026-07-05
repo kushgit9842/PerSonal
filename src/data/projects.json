@@ -7,7 +7,7 @@
     "techStack": ["React.js", "Vite", "Node.js", "Google Maps API", "Gemini API"],
     "imageUrl": "/MidWay.png",
     "liveUrl": "https://midwaymeet.vercel.app",
-    "repoUrl": "",
+    "repoUrl": "private",
     "impact": "Replaces guesswork midpoints with a fairness-optimized routing algorithm and automated scheduling",
     "featured": true,
     "order": 1
