@@ -32,7 +32,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Alex Morgan | Full Stack Developer Portfolio",
+  title: "Kushagra Kaushal | Full Stack Developer Portfolio",
   description:
     "Full Stack Developer specializing in React, TypeScript, Node.js, and cloud architectures. Explore my projects, skills, and experience building exceptional digital products.",
   keywords: [
@@ -43,18 +43,18 @@ export const metadata: Metadata = {
     "Portfolio",
     "Software Engineer",
   ],
-  authors: [{ name: "Alex Morgan" }],
+  authors: [{ name: "Kushagra Kaushal" }],
   openGraph: {
-    title: "Alex Morgan | Full Stack Developer Portfolio",
+    title: "Kushagra Kaushal | Full Stack Developer Portfolio",
     description:
       "Explore my work in building performant, accessible, and visually stunning web applications.",
     type: "website",
     locale: "en_US",
-    siteName: "Alex Morgan Portfolio",
+    siteName: "Kushagra Kaushal Portfolio",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Alex Morgan | Full Stack Developer",
+    title: "Kushagra Kaushal | Full Stack Developer",
     description:
       "Full Stack Developer building exceptional digital experiences.",
   },
