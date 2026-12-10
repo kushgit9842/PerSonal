@@ -26,6 +26,18 @@
     "order": 2
   },
   {
+    "id": "sql-server-mcp",
+    "title": "SQL Server MCP",
+    "summary": "Read-only MCP server that lets AI assistants inspect SQL Server schemas and run queries.",
+    "description": "Built a TypeScript Model Context Protocol server that connects clients such as Claude and Cursor to Microsoft SQL Server. Enforced read-only access through application-level query validation and a least-privilege database login. Added configurable row limits and query timeouts, with support for local stdio clients and multi-client HTTP sessions.",
+    "techStack": ["TypeScript", "Node.js", "Microsoft SQL Server", "Model Context Protocol"],
+    "imageUrl": "/sql-server-mcp.png",
+    "repoUrl": "https://github.com/kushgit9842/MCP_MS_SQL",
+    "impact": "Lets AI assistants explore SQL Server data while keeping write access disabled",
+    "featured": true,
+    "order": 3
+  },
+  {
     "id": "greencart",
     "title": "GreenCart",
     "summary": "Full-stack grocery delivery app with optimized Stripe payment flows, cutting checkout time by 20%.",
@@ -36,7 +48,7 @@
     "repoUrl": "https://github.com/kushgit9842/greencart",
     "impact": "Reduced checkout time by 20% and media load times by 30-40%, handling 100+ concurrent requests at 99.9% uptime",
     "featured": true,
-    "order": 3
+    "order": 4
   },
   {
     "id": "leetcode-github-sync",
@@ -49,7 +61,7 @@
     "repoUrl": "https://github.com/kushgit9842/Leetcode-Sync-Engine",
     "impact": "Adopted by 100+ users, saving ~3 hours/week each with a 99.9% sync success rate",
     "featured": true,
-    "order": 4
+    "order": 5
   },
   {
     "id": "leetcode-thinking-coach",
@@ -62,6 +74,6 @@
     "repoUrl": "https://github.com/kushgit9842/Leetcode-Thinking-Coach",
     "impact": "Delivers structured, real-time AI coaching without leaving the LeetCode editor",
     "featured": true,
-    "order": 5
+    "order": 6
   }
 ]
