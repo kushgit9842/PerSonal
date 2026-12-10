@@ -2,13 +2,13 @@
   {
     "id": "midway-place-finder",
     "title": "Midway Place Finder",
-    "summary": "Full-stack app that finds the fairest place to meet, using real-time traffic and transit data instead of simple geographic midpoints.",
-    "description": "Built a full-stack web application with React, Vite, and Node.js that computes optimal meeting locations from real-time traffic and transit data. Designed a time-aware routing algorithm that balances travel time across participants rather than defaulting to a geographic midpoint, ensuring every attendee gets a genuinely fair commute. Integrated the Google Maps and Places APIs for live routing and venue data, and used the Gemini API to power smart, category-based place recommendations. Automated ICS calendar generation for one-click scheduling and shipped on Vercel with serverless functions, following modern development practices with Git and ESLint.",
-    "techStack": ["React.js", "Vite", "Node.js", "Google Maps API", "Gemini API"],
+    "summary": "Full-stack meetup planner that ranks venues by how evenly they split travel time for two to four people.",
+    "description": "Built and deployed a meetup planner that geocodes two to four starting points and uses Weiszfeld’s algorithm to find their geometric median. Shortlisted nearby venues by straight-line distance balance, then ranked them by travel times from Google Maps Directions, accounting for expected traffic at the selected departure time. Added a 15-minute results cache and per-visitor rate limits to reduce repeat Maps requests. Built Google sign-in and PostgreSQL-backed search credits, verified Razorpay payment signatures, and made plan activation idempotent across checkout callbacks and webhooks.",
+    "techStack": ["React", "Node.js", "Express", "PostgreSQL", "Google Maps APIs"],
     "imageUrl": "/MidWay.png",
     "liveUrl": "https://midwaymeet.vercel.app",
     "repoUrl": "private",
-    "impact": "Replaces guesswork midpoints with a fairness-optimized routing algorithm and automated scheduling",
+    "impact": "Balances travel time across participants and reduces repeat Maps requests with a 15-minute cache",
     "featured": true,
     "order": 1
   },
