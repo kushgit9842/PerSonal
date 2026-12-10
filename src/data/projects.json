@@ -13,6 +13,18 @@
     "order": 1
   },
   {
+    "id": "order-management",
+    "title": "Order Management for Makeup Artists",
+    "summary": "Installable mobile app for managing makeup bookings, clients, and payments.",
+    "description": "Built a mobile-first progressive web app where makeup artists can manage bookings, maintain a service catalog, and record deposits and partial payments. Added an overview of upcoming bookings and outstanding balances, one-tap WhatsApp payment reminders, revenue reports, and CSV exports. Built the API with Node.js and Neon PostgreSQL on Vercel, with a private workspace for each artist.",
+    "techStack": ["JavaScript", "Node.js", "PostgreSQL", "Progressive Web App", "Vercel"],
+    "imageUrl": "/order-management.png",
+    "repoUrl": "https://github.com/kushgit9842/Order-Management",
+    "impact": "Gives artists one place to track bookings, payments, and balances due",
+    "featured": true,
+    "order": 2
+  },
+  {
     "id": "greencart",
     "title": "GreenCart",
     "summary": "Full-stack grocery delivery app with optimized Stripe payment flows, cutting checkout time by 20%.",
@@ -23,7 +35,7 @@
     "repoUrl": "https://github.com/kushgit9842/greencart",
     "impact": "Reduced checkout time by 20% and media load times by 30-40%, handling 100+ concurrent requests at 99.9% uptime",
     "featured": true,
-    "order": 2
+    "order": 3
   },
   {
     "id": "leetcode-github-sync",
@@ -36,7 +48,7 @@
     "repoUrl": "https://github.com/kushgit9842/Leetcode-Sync-Engine",
     "impact": "Adopted by 100+ users, saving ~3 hours/week each with a 99.9% sync success rate",
     "featured": true,
-    "order": 3
+    "order": 4
   },
   {
     "id": "leetcode-thinking-coach",
@@ -49,6 +61,6 @@
     "repoUrl": "https://github.com/kushgit9842/Leetcode-Thinking-Coach",
     "impact": "Delivers structured, real-time AI coaching without leaving the LeetCode editor",
     "featured": true,
-    "order": 4
+    "order": 5
   }
 ]
