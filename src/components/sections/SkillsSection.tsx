@@ -21,8 +21,7 @@ export default function SkillsSection() {
           style={{ fontFamily: "var(--font-outfit)" }}
         />
         <p className="mt-4 max-w-2xl text-lg text-[var(--text-secondary)]">
-          A comprehensive overview of my technical toolkit, from frontend interfaces
-          to backend systems and cloud infrastructure.
+          The languages and tools I use to build backend systems and applied AI applications.
         </p>
       </div>
 
@@ -35,9 +34,9 @@ export default function SkillsSection() {
             viewport={{ once: true, margin: "-100px" }}
             transition={{ duration: 0.5, delay: index * 0.1 }}
           >
-            <h3 className="mb-6 text-xl font-semibold text-[var(--text-primary)]">
+            <h3 className="mb-6 flex items-center gap-4 text-xl font-semibold text-[var(--text-primary)]">
               {category}
-              <span className="ml-4 inline-block h-px w-24 bg-gradient-to-r from-[var(--accent-cyan)] to-transparent align-middle opacity-50" />
+              <span aria-hidden="true" className="h-px max-w-24 flex-1 bg-gradient-to-r from-[var(--accent-cyan)] to-transparent opacity-50" />
             </h3>
             
             <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">

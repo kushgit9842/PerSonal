@@ -24,6 +24,7 @@ export default function SkillBadge({ skill, index }: SkillBadgeProps) {
       initial={{ opacity: 0, scale: 0.9 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true }}
+      className="min-w-0"
       transition={{
         type: "spring",
         stiffness: 300,
@@ -31,9 +32,9 @@ export default function SkillBadge({ skill, index }: SkillBadgeProps) {
         delay: index * 0.05,
       }}
     >
-      <div ref={tiltRef}>
+      <div ref={tiltRef} className="h-full">
         <GlassCard
-          className="group flex flex-col items-center justify-center gap-3 p-4 text-center"
+          className="group relative flex h-full min-h-16 flex-col items-center justify-center gap-3 overflow-hidden px-3 py-4 text-center sm:px-4"
           glow={false}
         >
           {/* Subtle accent glow behind the text */}
@@ -46,7 +47,7 @@ export default function SkillBadge({ skill, index }: SkillBadgeProps) {
               className="z-10 h-8 w-8 object-contain opacity-80 transition-opacity group-hover:opacity-100"
             />
           )}
-          <span className="z-10 text-sm font-medium text-[var(--text-primary)]">
+          <span className="z-10 max-w-full text-sm font-medium wrap-anywhere text-[var(--text-primary)]">
             {skill.name}
           </span>
 

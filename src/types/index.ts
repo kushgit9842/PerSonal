@@ -16,12 +16,12 @@ export interface PersonalInfo {
 }
 
 export type SkillCategory =
-  | "Frontend"
-  | "Backend"
-  | "Database"
-  | "DevOps"
-  | "Tools"
-  | "Languages";
+  | "Backend & APIs"
+  | "Applied AI"
+  | "AI Tooling & Validation"
+  | "Databases & Caching"
+  | "Languages"
+  | "Testing & Delivery";
 
 export interface Project {
   id: string;

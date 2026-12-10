@@ -118,6 +118,7 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-gutter: stable;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -131,6 +132,32 @@ body {
   transition:
     background var(--transition-base),
     color var(--transition-base);
+}
+
+html:has(.project-details[open]) {
+  overflow: hidden;
+}
+
+.project-details {
+  width: min(42rem, calc(100% - 1.5rem));
+  max-height: calc(100dvh - 2 * max(0.75rem, env(safe-area-inset-top), env(safe-area-inset-bottom)));
+}
+
+.project-details::backdrop {
+  background: rgb(8 10 20 / 74%);
+  backdrop-filter: blur(4px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .project-details[open],
+  .project-details[open]::backdrop {
+    animation: project-details-enter 160ms ease-out;
+  }
+}
+
+@keyframes project-details-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
 }
 
 /* ============================================
