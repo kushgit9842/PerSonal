@@ -19,6 +19,7 @@
     "description": "Built a mobile-first progressive web app where makeup artists can manage bookings, maintain a service catalog, and record deposits and partial payments. Added an overview of upcoming bookings and outstanding balances, one-tap WhatsApp payment reminders, revenue reports, and CSV exports. Built the API with Node.js and Neon PostgreSQL on Vercel, with a private workspace for each artist.",
     "techStack": ["JavaScript", "Node.js", "PostgreSQL", "Progressive Web App", "Vercel"],
     "imageUrl": "/order-management.png",
+    "liveUrl": "https://order-management-coral.vercel.app",
     "repoUrl": "https://github.com/kushgit9842/Order-Management",
     "impact": "Gives artists one place to track bookings, payments, and balances due",
     "featured": true,

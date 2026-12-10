@@ -1,5 +1,19 @@
 [
   {
+    "id": "celebal-technologies-2026",
+    "company": "Celebal Technologies",
+    "role": "Software Engineer",
+    "startDate": "2026-06",
+    "location": "Jaipur, India",
+    "achievements": [
+      "Built a question-answering pipeline for fleet and vessel data that routes queries between vector search and SQL, with automatic fallback.",
+      "Added parallel retrieval, a second retrieval pass when evidence is incomplete, and evaluation across multiple answer-quality metrics.",
+      "Built nine approved query tools for structured data and scoped Redis caches by tenant and role to keep responses isolated.",
+      "Built an Azure OpenAI workflow to classify engineering requirements, flag ambiguity, and generate test intents. Validated outputs with Pydantic and built a Streamlit dashboard for reviewer clarifications and Automotive SPICE traceability."
+    ],
+    "technologies": ["Python", "SQL", "Redis", "Azure OpenAI", "Pydantic", "Streamlit"]
+  },
+  {
     "id": "proddtech-2025",
     "company": "Proddtech Consulting Private Limited",
     "role": "Software Developer Intern (Remote)",
