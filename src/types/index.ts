@@ -15,13 +15,7 @@ export interface PersonalInfo {
   location?: string;
 }
 
-export type SkillCategory =
-  | "Backend & APIs"
-  | "Applied AI"
-  | "AI Tooling & Validation"
-  | "Databases & Caching"
-  | "Languages"
-  | "Testing & Delivery";
+export type SkillCategory = "Languages and backend" | "Data systems" | "Applied AI and tooling";
 
 export interface Project {
   id: string;
