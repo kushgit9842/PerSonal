@@ -3,12 +3,26 @@ import { getSkillsByCategory } from "@/lib/data";
 export default function SkillsSection() {
   return (
     <section id="skills" className="section-container">
-      <h2 className="mb-8 text-3xl font-bold tracking-tight sm:text-4xl">Skills</h2>
-      <div className="grid gap-6 md:grid-cols-3">
+      <header className="mb-12 text-center md:mb-16 md:text-left">
+        <h2 className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">Skills &amp; Technologies</h2>
+        <p className="mt-4 max-w-2xl text-lg text-[var(--text-secondary)]">
+          The languages and tools I use to build backend systems and applied AI applications.
+        </p>
+      </header>
+      <div className="flex flex-col gap-12">
         {Object.entries(getSkillsByCategory()).map(([category, skills]) => (
-          <div key={category} className="border-t border-[var(--glass-border)] pt-4">
-            <h3 className="mb-2 text-lg font-semibold">{category}</h3>
-            <p className="leading-relaxed text-[var(--text-secondary)]">{skills.map(({ name }) => name).join(" · ")}</p>
+          <div key={category}>
+            <h3 className="mb-6 flex items-center gap-4 text-xl font-semibold">
+              {category}
+              <span aria-hidden="true" className="h-px max-w-24 flex-1 bg-gradient-to-r from-[var(--accent-cyan)] to-transparent" />
+            </h3>
+            <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6">
+              {skills.map(({ name }) => (
+                <li key={name} className="glass flex min-h-16 items-center justify-center px-3 py-4 text-center text-sm font-medium">
+                  {name}
+                </li>
+              ))}
+            </ul>
           </div>
         ))}
       </div>

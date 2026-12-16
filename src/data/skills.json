@@ -1,62 +1,30 @@
 [
-  {
-    "name": "Python",
-    "category": "Languages and backend"
-  },
-  {
-    "name": "TypeScript",
-    "category": "Languages and backend"
-  },
-  {
-    "name": "JavaScript",
-    "category": "Languages and backend"
-  },
-  {
-    "name": "Node.js",
-    "category": "Languages and backend"
-  },
-  {
-    "name": "React",
-    "category": "Languages and backend"
-  },
-  {
-    "name": "Express",
-    "category": "Languages and backend"
-  },
-  {
-    "name": "SQL",
-    "category": "Data systems"
-  },
-  {
-    "name": "PostgreSQL",
-    "category": "Data systems"
-  },
-  {
-    "name": "Microsoft SQL Server",
-    "category": "Data systems"
-  },
-  {
-    "name": "Redis",
-    "category": "Data systems"
-  },
-  {
-    "name": "Azure OpenAI",
-    "category": "Applied AI and tooling"
-  },
-  {
-    "name": "Vector search",
-    "category": "Applied AI and tooling"
-  },
-  {
-    "name": "Retrieval evaluation",
-    "category": "Applied AI and tooling"
-  },
-  {
-    "name": "Model Context Protocol",
-    "category": "Applied AI and tooling"
-  },
-  {
-    "name": "Pydantic",
-    "category": "Applied AI and tooling"
-  }
+  { "name": "Node.js", "category": "Backend & APIs" },
+  { "name": "Express.js", "category": "Backend & APIs" },
+  { "name": "REST APIs", "category": "Backend & APIs" },
+  { "name": "API Authentication", "category": "Backend & APIs" },
+  { "name": "Rate Limiting", "category": "Backend & APIs" },
+
+  { "name": "Azure OpenAI", "category": "Applied AI" },
+  { "name": "Retrieval-Augmented Generation (RAG)", "category": "Applied AI" },
+  { "name": "Vector Search", "category": "Applied AI" },
+  { "name": "LLM Evaluation", "category": "Applied AI" },
+
+  { "name": "Model Context Protocol (MCP)", "category": "AI Tooling & Validation" },
+  { "name": "Multi-Agent Workflows", "category": "AI Tooling & Validation" },
+  { "name": "Pydantic", "category": "AI Tooling & Validation" },
+
+  { "name": "PostgreSQL", "category": "Databases & Caching" },
+  { "name": "Microsoft SQL Server", "category": "Databases & Caching" },
+  { "name": "Redis", "category": "Databases & Caching" },
+  { "name": "Role-Based Access Control (RBAC)", "category": "Databases & Caching" },
+
+  { "name": "Python", "category": "Languages" },
+  { "name": "TypeScript", "category": "Languages" },
+  { "name": "JavaScript", "category": "Languages" },
+  { "name": "SQL", "category": "Languages" },
+
+  { "name": "Vitest", "category": "Testing & Delivery" },
+  { "name": "Git", "category": "Testing & Delivery" },
+  { "name": "Azure DevOps", "category": "Testing & Delivery" }
 ]
