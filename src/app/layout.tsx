@@ -31,37 +31,21 @@ const outfit = Outfit({
   display: "swap",
 });
 
+const title = "Kushagra Kaushal | Software Engineer";
+const description = "Software engineer at Celebal Technologies in Jaipur. Explore fleet-data search, AI-assisted requirements review, and read-only SQL Server tooling.";
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://kushgit9842.github.io/PerSonal";
+const previewImage = siteUrl.replace(/\/$/, "") + "/portfolio-preview.png";
+
 export const metadata: Metadata = {
-  title: "Kushagra Kaushal | Full Stack Developer Portfolio",
-  description:
-    "Full Stack Developer specializing in React, TypeScript, Node.js, and cloud architectures. Explore my projects, skills, and experience building exceptional digital products.",
-  keywords: [
-    "Full Stack Developer",
-    "React",
-    "TypeScript",
-    "Next.js",
-    "Portfolio",
-    "Software Engineer",
-  ],
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
   authors: [{ name: "Kushagra Kaushal" }],
   openGraph: {
-    title: "Kushagra Kaushal | Full Stack Developer Portfolio",
-    description:
-      "Explore my work in building performant, accessible, and visually stunning web applications.",
-    type: "website",
-    locale: "en_US",
-    siteName: "Kushagra Kaushal Portfolio",
+    title, description, type: "website", siteName: "Kushagra Kaushal",
+    images: [{ url: previewImage, width: 1200, height: 630, alt: title }],
   },
-  twitter: {
-    card: "summary_large_image",
-    title: "Kushagra Kaushal | Full Stack Developer",
-    description:
-      "Full Stack Developer building exceptional digital experiences.",
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
+  twitter: { card: "summary_large_image", title, description, images: [previewImage] },
 };
 
 export default function RootLayout({

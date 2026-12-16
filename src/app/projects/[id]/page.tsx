@@ -17,7 +17,14 @@ async function readProject(params: Props["params"]) {
 
 export async function generateMetadata({ params }: Props) {
   const project = await readProject(params);
-  return { title: project.title + " | Kushagra Kaushal", description: project.summary };
+  const title = project.title + " | Kushagra Kaushal";
+  const description = project.summary;
+  const images = project.imageUrl ? ["." + project.imageUrl] : [];
+  return {
+    title, description,
+    openGraph: { title, description, images },
+    twitter: { card: "summary_large_image" as const, title, description, images },
+  };
 }
 
 export default async function ProjectPage({ params }: Props) {
