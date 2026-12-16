@@ -1,6 +1,6 @@
 "use client";
 
-import React, { Suspense, useEffect, useRef, useState } from "react";
+import React, { Suspense, useEffect, useRef, useState, useSyncExternalStore } from "react";
 import dynamic from "next/dynamic";
 
 
@@ -21,14 +21,22 @@ const FloatingDots = dynamic(
   { ssr: false }
 );
 
+const motionQuery = "(prefers-reduced-motion: no-preference)";
+function subscribeToMotion(callback: () => void) {
+  const query = window.matchMedia(motionQuery);
+  query.addEventListener("change", callback);
+  return () => query.removeEventListener("change", callback);
+}
+
 export default function HeroSection() {
+  const allowMotion = useSyncExternalStore(subscribeToMotion, () => window.matchMedia(motionQuery).matches, () => false);
   const personal = getPersonalInfo();
   const sectionRef = useRef<HTMLElement>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
 
   useEffect(() => {
     const section = sectionRef.current;
-    if (!section) return;
+    if (!section || !allowMotion) return;
 
     let ticking = false;
 
@@ -51,7 +59,7 @@ export default function HeroSection() {
     updateProgress();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
+  }, [allowMotion]);
 
   return (
     <section
@@ -61,12 +69,12 @@ export default function HeroSection() {
     >
       {/* 3D Background Canvas — minimal wireframe line-art, off-center */}
       <Suspense fallback={<div className="hero-canvas-fallback" />}>
-        <HeroScene scrollProgress={scrollProgress} />
+        {allowMotion && <HeroScene scrollProgress={scrollProgress} />}
       </Suspense>
 
       {/* Floating dot field — antigravity-style, cursor-reactive parallax */}
       <Suspense fallback={null}>
-        <FloatingDots />
+        {allowMotion && <FloatingDots />}
       </Suspense>
 
       {/* Ambient gradient blobs */}

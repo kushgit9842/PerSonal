@@ -321,3 +321,12 @@ html:has(.project-details[open]) {
     transparent 70%
   );
 }
+
+section[id] {
+  scroll-margin-top: 4.5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .gradient-blob { animation: none; }
+}
