@@ -42,7 +42,7 @@
   --text-accent: #3b82f6;
 
   /* Spacing */
-  --section-padding: clamp(4rem, 10vw, 8rem);
+  --section-padding: clamp(2rem, 4vw, 3rem);
   --container-max: 1200px;
 
   /* Transitions */

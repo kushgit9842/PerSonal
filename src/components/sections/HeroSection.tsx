@@ -65,7 +65,7 @@ export default function HeroSection() {
     <section
       ref={sectionRef}
       id="hero"
-      className="relative flex min-h-[72svh] py-28 items-center justify-center overflow-hidden"
+      className="relative flex items-center justify-center overflow-hidden pb-8 pt-24 sm:pb-12 sm:pt-32"
     >
       {/* 3D Background Canvas — minimal wireframe line-art, off-center */}
       <Suspense fallback={<div className="hero-canvas-fallback" />}>
