@@ -28,7 +28,7 @@ export default function Footer() {
         </p>
 
         <div className="flex gap-4 text-sm text-[var(--text-muted)]">
-          <a href={personal.resumeUrl} className="underline">Résumé (PDF)</a>
+          <a href={personal.resumeUrl} className="underline">View resume</a>
         </div>
       </div>
     </footer>

@@ -94,7 +94,7 @@ export default function HeroSection() {
         <p className="mt-3 text-sm text-[var(--text-secondary)]">{personal.location} · NIT Jaipur</p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a href="#experience" className="rounded-full bg-blue-700 px-6 py-3 font-medium text-white hover:bg-blue-600">View experience</a>
-          <a href={personal.resumeUrl} className="glass glass-hover rounded-full px-6 py-3 font-medium">View résumé (PDF)</a>
+          <a href={personal.resumeUrl} className="glass glass-hover rounded-full px-6 py-3 font-medium">View resume</a>
         </div>
       </div>
     </section>

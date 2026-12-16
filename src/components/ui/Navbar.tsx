@@ -97,7 +97,7 @@ export default function Navbar() {
               )}
             </a>
           ))}
-          <a href={personal.resumeUrl} className="px-3 py-2 text-sm font-semibold">Résumé</a>
+          <a href={personal.resumeUrl} className="px-3 py-2 text-sm font-semibold">View resume</a>
           <ThemeToggle className="ml-2" />
         </div>
 
@@ -142,7 +142,7 @@ export default function Navbar() {
                   {label}
                 </a>
               ))}
-              <a href={personal.resumeUrl} className="px-4 py-3 font-medium">Résumé (PDF)</a>
+              <a href={personal.resumeUrl} className="px-4 py-3 font-medium">View resume</a>
             </div>
           </motion.div>
         )}
