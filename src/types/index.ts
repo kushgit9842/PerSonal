@@ -33,6 +33,7 @@ export interface Project {
   liveUrl?: string;
   repoUrl?: string;
   impact?: string;
+  decisions?: { title: string; detail: string }[];
   featured: boolean;
   order: number;
 }

@@ -16,7 +16,21 @@
     "repoUrl": "private",
     "impact": "Balances travel time across participants and reduces repeat Maps requests with a 15-minute cache",
     "featured": true,
-    "order": 2
+    "order": 2,
+    "decisions": [
+      {
+        "title": "Choose the midpoint",
+        "detail": "A geographic midpoint can still give travelers unequal journeys. Start with the geometric median, shortlist nearby venues, then rank them by traffic-aware travel times for the chosen departure."
+      },
+      {
+        "title": "Limit repeat requests",
+        "detail": "Cache results for 15 minutes and rate-limit visitors to control calls to Google Maps."
+      },
+      {
+        "title": "Activate search credits once",
+        "detail": "Verify Razorpay signatures and make activation idempotent so a webhook and checkout callback for the same purchase cannot apply the plan twice."
+      }
+    ]
   },
   {
     "id": "order-management",
@@ -35,7 +49,17 @@
     "repoUrl": "https://github.com/kushgit9842/Order-Management",
     "impact": "Gives artists one place to track bookings, payments, and balances due",
     "featured": true,
-    "order": 3
+    "order": 3,
+    "decisions": [
+      {
+        "title": "Follow a booking through payment",
+        "detail": "An artist can create a booking, record a deposit, see the outstanding balance, and open a WhatsApp reminder."
+      },
+      {
+        "title": "Keep artists’ records separate",
+        "detail": "The Node.js API and PostgreSQL database maintain a private workspace for each artist. Revenue reports and CSV exports draw on the recorded payments."
+      }
+    ]
   },
   {
     "id": "sql-server-mcp",
@@ -52,7 +76,21 @@
     "repoUrl": "https://github.com/kushgit9842/MCP_MS_SQL",
     "impact": "Lets AI assistants explore SQL Server data while keeping write access disabled",
     "featured": true,
-    "order": 1
+    "order": 1,
+    "decisions": [
+      {
+        "title": "Limit database permissions",
+        "detail": "A least-privilege SQL Server login works alongside application-level query validation. For example, an assistant can list tables and inspect columns to plan a read-only query."
+      },
+      {
+        "title": "Bound query execution",
+        "detail": "Configurable row limits and query timeouts constrain the work a client can request."
+      },
+      {
+        "title": "Support different clients",
+        "detail": "Local assistants can connect over stdio. HTTP sessions support multiple connected clients."
+      }
+    ]
   },
   {
     "id": "greencart",
