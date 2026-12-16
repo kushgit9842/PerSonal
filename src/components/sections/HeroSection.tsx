@@ -2,8 +2,8 @@
 
 import React, { Suspense, useEffect, useRef, useState } from "react";
 import dynamic from "next/dynamic";
-import { motion } from "framer-motion";
-import AnimatedText from "@/components/ui/AnimatedText";
+
+
 import { getPersonalInfo } from "@/lib/data";
 
 // Lazy-load Three.js canvas — never SSR
@@ -53,18 +53,11 @@ export default function HeroSection() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleScrollToProjects = () => {
-    const el = document.getElementById("projects");
-    if (el) {
-      el.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <section
       ref={sectionRef}
       id="hero"
-      className="relative flex min-h-screen items-center justify-center overflow-hidden"
+      className="relative flex min-h-[72svh] py-28 items-center justify-center overflow-hidden"
     >
       {/* 3D Background Canvas — minimal wireframe line-art, off-center */}
       <Suspense fallback={<div className="hero-canvas-fallback" />}>
@@ -86,71 +79,16 @@ export default function HeroSection() {
       {/* Gradient overlay for text readability, blending into the page background */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-[var(--bg-primary)]" />
 
-      {/* Hero Content */}
-      <motion.div
-        style={{
-          opacity: Math.max(0, 1 - scrollProgress * 1.6),
-          transform: `translateY(${scrollProgress * 60}px) scale(${1 - scrollProgress * 0.08})`,
-        }}
-        className="relative z-10 mx-auto max-w-4xl px-6 text-center"
-      >
-        {/* Name */}
-        <AnimatedText
-          text={personal.name}
-          as="h1"
-          className="mb-4 text-5xl font-bold tracking-tight sm:text-6xl md:text-7xl lg:text-8xl"
-          variant="fade-up"
-          delay={0.4}
-          staggerDelay={0.05}
-        />
-
-        {/* Title with gradient */}
-        <motion.h2
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.8 }}
-          className="hero-title-gradient mb-6 text-xl font-semibold sm:text-2xl md:text-3xl"
-          style={{ fontFamily: "var(--font-outfit)" }}
-        >
-          {personal.title}
-        </motion.h2>
-
-        {/* Tagline */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 1.0 }}
-          className="mx-auto mb-10 max-w-2xl text-base leading-relaxed text-[var(--text-secondary)] sm:text-lg"
-        >
-          {personal.tagline}
-        </motion.p>
-
-        {/* CTA Buttons */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 1.2 }}
-          className="flex flex-col items-center justify-center gap-4 sm:flex-row"
-        >
-          <button
-            onClick={handleScrollToProjects}
-            id="cta-view-work"
-            className="group relative overflow-hidden rounded-full px-8 py-3 font-medium text-white transition-all duration-300"
-            style={{ background: "var(--gradient-primary)" }}
-          >
-            <span className="relative z-10">View My Work</span>
-            <div className="absolute inset-0 bg-gradient-to-r from-[var(--accent-violet)] to-[var(--accent-blue)] opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
-          </button>
-
-          <a
-            href={`mailto:${personal.email}`}
-            id="cta-contact"
-            className="glass glass-hover rounded-full px-8 py-3 font-medium text-[var(--text-primary)] transition-all duration-300"
-          >
-            Get in Touch
-          </a>
-        </motion.div>
-      </motion.div>
+      <div className="relative z-10 mx-auto max-w-3xl px-6 text-center">
+        <h1 className="text-5xl font-bold tracking-tight sm:text-6xl">{personal.name}</h1>
+        <p className="hero-title-gradient mt-4 text-xl font-semibold sm:text-3xl">{personal.title}</p>
+        <p className="mx-auto mt-6 max-w-2xl leading-relaxed text-[var(--text-secondary)] sm:text-lg">{personal.tagline}</p>
+        <p className="mt-3 text-sm text-[var(--text-secondary)]">{personal.location} · NIT Jaipur</p>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <a href="#experience" className="rounded-full bg-blue-700 px-6 py-3 font-medium text-white hover:bg-blue-600">View experience</a>
+          <a href="#projects" className="glass glass-hover rounded-full px-6 py-3 font-medium">Explore projects</a>
+        </div>
+      </div>
     </section>
   );
 }
