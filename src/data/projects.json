@@ -16,7 +16,7 @@
     "repoUrl": "private",
     "impact": "Balances travel time across participants and reduces repeat Maps requests with a 15-minute cache",
     "featured": true,
-    "order": 2,
+    "order": 1,
     "decisions": [
       {
         "title": "Choose the midpoint",
@@ -72,7 +72,7 @@
     "repoUrl": "https://github.com/kushgit9842/Order-Management",
     "impact": "Gives artists one place to track bookings, payments, and balances due",
     "featured": true,
-    "order": 3,
+    "order": 2,
     "decisions": [
       {
         "title": "Follow a booking through payment",
@@ -124,7 +124,7 @@
     "repoUrl": "https://github.com/kushgit9842/MCP_MS_SQL",
     "impact": "Lets AI assistants explore SQL Server data while keeping write access disabled",
     "featured": true,
-    "order": 1,
+    "order": 3,
     "decisions": [
       {
         "title": "Limit database permissions",
