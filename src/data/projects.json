@@ -30,7 +30,30 @@
         "title": "Activate search credits once",
         "detail": "Verify Razorpay signatures and make activation idempotent so a webhook and checkout callback for the same purchase cannot apply the plan twice."
       }
-    ]
+    ],
+    "example": {
+      "caption": "Example comparison for two travelers",
+      "columns": [
+        "Venue",
+        "Traveler A",
+        "Traveler B",
+        "Time gap"
+      ],
+      "rows": [
+        [
+          "Café A",
+          "18 min",
+          "21 min",
+          "3 min"
+        ],
+        [
+          "Café B",
+          "12 min",
+          "27 min",
+          "15 min"
+        ]
+      ]
+    }
   },
   {
     "id": "order-management",
@@ -59,7 +82,32 @@
         "title": "Keep artists’ records separate",
         "detail": "The Node.js API and PostgreSQL database maintain a private workspace for each artist. Revenue reports and CSV exports draw on the recorded payments."
       }
-    ]
+    ],
+    "example": {
+      "caption": "Example bridal booking",
+      "columns": [
+        "Payment stage",
+        "Recorded amount",
+        "Balance due"
+      ],
+      "rows": [
+        [
+          "Booking confirmed",
+          "₹0",
+          "₹12,000"
+        ],
+        [
+          "Deposit received",
+          "₹3,000",
+          "₹9,000"
+        ],
+        [
+          "Final payment",
+          "₹9,000",
+          "₹0"
+        ]
+      ]
+    }
   },
   {
     "id": "sql-server-mcp",
@@ -90,7 +138,24 @@
         "title": "Support different clients",
         "detail": "Local assistants can connect over stdio. HTTP sessions support multiple connected clients."
       }
-    ]
+    ],
+    "example": {
+      "caption": "Example of a schema inspection",
+      "columns": [
+        "Assistant request",
+        "Example response"
+      ],
+      "rows": [
+        [
+          "List tables",
+          "dbo.Bookings"
+        ],
+        [
+          "Inspect dbo.Bookings",
+          "BookingId (int), StartsAt (datetime2)"
+        ]
+      ]
+    }
   },
   {
     "id": "greencart",
@@ -145,6 +210,27 @@
     "imageUrl": "/leetcodehelpp.png",
     "repoUrl": "https://github.com/kushgit9842/Leetcode-Thinking-Coach",
     "featured": false,
-    "order": 6
+    "order": 6,
+    "example": {
+      "caption": "Example hint progression for a two-sum problem",
+      "columns": [
+        "Hint stage",
+        "Illustrative guidance"
+      ],
+      "rows": [
+        [
+          "Direction",
+          "What value would complete the pair for the current number?"
+        ],
+        [
+          "Approach",
+          "Could you check whether that value appeared earlier?"
+        ],
+        [
+          "Debug",
+          "If the same number appears twice, does your lookup use two different indices?"
+        ]
+      ]
+    }
   }
 ]

@@ -41,6 +41,17 @@ export default async function ProjectPage({ params }: Props) {
           {project.decisions.map(({ title, detail }) => <div key={title}><dt className="font-semibold">{title}</dt><dd className="mt-1 leading-relaxed text-[var(--text-secondary)]">{detail}</dd></div>)}
         </dl>
       ) : <p className="leading-relaxed">{project.description}</p>}
+      {project.example && (
+        <div className="mt-8 overflow-x-auto">
+          <table className="w-full border-collapse text-left text-sm">
+            <caption className="mb-3 text-left text-lg font-semibold">{project.example.caption}</caption>
+            <thead><tr>{project.example.columns.map((column) => <th key={column} scope="col" className="border-b border-[var(--glass-border)] px-2 py-2">{column}</th>)}</tr></thead>
+            <tbody>{project.example.rows.map((row) => (
+              <tr key={row[0]}>{row.map((cell, index) => <td key={index} className="border-b border-[var(--glass-border)] px-2 py-3 align-top">{cell}</td>)}</tr>
+            ))}</tbody>
+          </table>
+        </div>
+      )}
       <p className="my-6 text-sm text-[var(--text-secondary)]">{project.techStack.join(" · ")}</p>
       <div className="flex flex-wrap items-center gap-5">
         {project.liveUrl && <a href={project.liveUrl} className="rounded-full bg-blue-700 px-5 py-3 font-medium text-white">Open live app</a>}

@@ -28,6 +28,7 @@ export interface Project {
   repoUrl?: string;
   impact?: string;
   decisions?: { title: string; detail: string }[];
+  example?: { caption: string; columns: string[]; rows: string[][] };
   featured: boolean;
   order: number;
 }
