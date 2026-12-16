@@ -31,9 +31,9 @@ export default function Home() {
     <main className="relative">
       <Navbar />
       <HeroSection />
+      <ExperienceSection />
       <ProjectsSection />
       <SkillsSection />
-      <ExperienceSection />
       <ContactSection />
       <Footer />
       <ScrollToTop />
