@@ -68,6 +68,7 @@
       "Vercel"
     ],
     "imageUrl": "/order-management.png",
+    "imageSize": { "width": 2880, "height": 1556 },
     "liveUrl": "https://order-management-coral.vercel.app",
     "repoUrl": "https://github.com/kushgit9842/Order-Management",
     "impact": "Gives artists one place to track bookings, payments, and balances due",

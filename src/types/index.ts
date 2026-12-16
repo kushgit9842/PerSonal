@@ -30,6 +30,7 @@ export interface Project {
   description: string;
   techStack: string[];
   imageUrl?: string;
+  imageSize?: { width: number; height: number };
   liveUrl?: string;
   repoUrl?: string;
   impact?: string;

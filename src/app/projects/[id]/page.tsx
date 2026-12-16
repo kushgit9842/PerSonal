@@ -34,7 +34,12 @@ export default async function ProjectPage({ params }: Props) {
       <Link href="/#projects" className="text-[var(--text-accent)]">← Portfolio projects</Link>
       <h1 className="mt-8 text-4xl font-bold tracking-tight sm:text-5xl">{project.title}</h1>
       <p className="mt-4 text-xl leading-relaxed">{project.summary}</p>
-      {project.imageUrl && <Image unoptimized src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${project.imageUrl}`} width={960} height={540} alt={project.title + " overview"} className="my-8 h-auto w-full rounded-xl border border-[var(--glass-border)]" />}
+      {project.imageUrl && <Image unoptimized src={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${project.imageUrl}`} width={project.imageSize?.width ?? 960} height={project.imageSize?.height ?? 540} alt={project.title + " overview"} className="my-8 h-auto w-full rounded-xl border border-[var(--glass-border)]" />}
+      {project.imageSize && project.imageUrl && (
+        <a href={`${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}${project.imageUrl}`} className="mb-6 inline-block text-sm text-[var(--text-accent)] underline">
+          View full-size screenshot
+        </a>
+      )}
       <h2 className="mb-3 text-2xl font-semibold">Engineering decisions</h2>
       {project.decisions ? (
         <dl className="space-y-4">

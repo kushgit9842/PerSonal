@@ -5,7 +5,18 @@ export default function ProjectCard({ project }: { project: Project }) {
   const href = `/projects/${project.id}/`;
   return (
     <article className="glass flex h-full flex-col overflow-hidden">
-      {project.imageUrl && <Link href={href} aria-label={`Read about ${project.title}`} className="block aspect-video bg-cover bg-top" style={{ backgroundImage: `url(.${project.imageUrl})` }} />}
+      {project.imageUrl && (
+        <Link
+          href={href}
+          aria-label={`Read about ${project.title}`}
+          className="block aspect-video bg-cover bg-top bg-no-repeat"
+          style={{
+            backgroundImage: `url(.${project.imageUrl})`,
+            aspectRatio: project.imageSize && `${project.imageSize.width} / ${project.imageSize.height}`,
+            backgroundSize: project.imageSize && "contain",
+          }}
+        />
+      )}
       <div className="flex flex-1 flex-col p-5">
         <h3 className="text-xl font-semibold"><Link href={href}>{project.title}</Link></h3>
         <p className="my-3 leading-relaxed text-[var(--text-secondary)]">{project.summary}</p>
