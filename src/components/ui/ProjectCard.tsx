@@ -41,14 +41,14 @@ export default function ProjectCard({ project, index, onOpen }: ProjectCardProps
                   : "linear-gradient(135deg, rgba(59, 130, 246, 0.2), rgba(139, 92, 246, 0.2), rgba(6, 182, 212, 0.15))",
               }}
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[var(--bg-primary)] via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent" />
           </div>
 
           <div className="flex flex-1 flex-col p-5">
             <h3 className="mb-2 text-lg font-semibold text-[var(--text-primary)]">
               {project.title}
             </h3>
-            <p className="mb-4 line-clamp-2 text-sm leading-relaxed text-[var(--text-secondary)]">
+            <p className="mb-4 text-sm leading-relaxed text-[var(--text-secondary)]">
               {project.summary}
             </p>
 
