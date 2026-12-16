@@ -12,11 +12,13 @@
     ],
     "technologies": [
       "Python",
-      "SQL",
-      "Redis",
       "Azure OpenAI",
-      "Pydantic",
-      "Streamlit"
+      "Hybrid RAG",
+      "Redis",
+      "Pydantic v2",
+      "SQL",
+      "ASP.NET Core",
+      "Entity Framework Core"
     ]
   },
   {
