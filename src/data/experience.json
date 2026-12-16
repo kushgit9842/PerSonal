@@ -6,12 +6,18 @@
     "startDate": "2026-06",
     "location": "Jaipur, India",
     "achievements": [
-      "Built a question-answering pipeline for fleet and vessel data that routes queries between vector search and SQL, with automatic fallback.",
-      "Added parallel retrieval, a second retrieval pass when evidence is incomplete, and evaluation across multiple answer-quality metrics.",
-      "Built nine approved query tools for structured data and scoped Redis caches by tenant and role to keep responses isolated.",
-      "Built an Azure OpenAI workflow to classify engineering requirements, flag ambiguity, and generate test intents. Validated outputs with Pydantic and built a Streamlit dashboard for reviewer clarifications and Automotive SPICE traceability."
+      "Built fleet-data search that routes questions to SQL or vector search, falls back when evidence is incomplete, and evaluates answer quality.",
+      "Added nine approved query tools and isolated Redis caches by tenant and role.",
+      "Built an Azure OpenAI requirements-review workflow that flags ambiguity and proposes tests. Reviewers can clarify requirements in Streamlit and trace them to Automotive SPICE, with outputs validated by Pydantic."
     ],
-    "technologies": ["Python", "SQL", "Redis", "Azure OpenAI", "Pydantic", "Streamlit"]
+    "technologies": [
+      "Python",
+      "SQL",
+      "Redis",
+      "Azure OpenAI",
+      "Pydantic",
+      "Streamlit"
+    ]
   },
   {
     "id": "proddtech-2025",
@@ -21,10 +27,14 @@
     "endDate": "2025-07",
     "location": "Bangalore, India",
     "achievements": [
-      "Refactored a monolithic dashboard into 8+ reusable React modules, boosting maintainability and load times",
-      "Built interactive geospatial range sliders and map filters for real-time location queries",
-      "Used React Router history API to persist search state across navigation, preventing data loss"
+      "Built map filters and range sliders for real-time location searches.",
+      "Preserved search filters across navigation using React Router so returning users could continue their searches.",
+      "Split a monolithic dashboard into eight or more reusable React modules."
     ],
-    "technologies": ["React", "React Router", "JavaScript"]
+    "technologies": [
+      "React",
+      "React Router",
+      "JavaScript"
+    ]
   }
 ]
