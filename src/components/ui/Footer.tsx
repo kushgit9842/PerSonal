@@ -28,7 +28,7 @@ export default function Footer() {
         </p>
 
         <div className="flex gap-4 text-sm text-[var(--text-muted)]">
-          <span>Built with Next.js & Three.js</span>
+          <a href={personal.resumeUrl} className="underline">Résumé (PDF)</a>
         </div>
       </div>
     </footer>
